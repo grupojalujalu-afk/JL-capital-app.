@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GRUPO J&L CAPITAL</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#0b2545">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="J&L Capital">
+<style>html,body{margin:0;height:100%;background:#0b2545;font-family:system-ui,sans-serif}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#0b2545}
+#m{color:#fff;padding:24px;text-align:center}</style></head><body>
+<div id="m">Cargando…</div>
+<script>
+// PEGA AQUÍ el enlace de tu app de Apps Script (el que termina en /exec)
+const https://script.google.com/macros/s/AKfycbw27guR5KT2KnX3b7R9CykYBfXmRnGHiX8QauOqrgWLX9e1NZsAmIPOxOGLu5RelOj0/exec";
+if(URL_APP.indexOf('https://script.google.com/')===0){
+  const f=document.createElement('iframe');f.src=URL_APP;f.allow='clipboard-write';document.body.appendChild(f);document.getElementById('m').remove();
+}else{document.getElementById('m').textContent='Falta pegar el enlace de la app en index.html (URL_APP).'}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script></body></html>
